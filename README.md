@@ -12,7 +12,7 @@
 
 A stunning interactive showcase featuring smooth hover animations that reveal client logos with dynamic visual effects. This project demonstrates advanced animation techniques using GSAP to create a professional, engaging user experience.
 
-- **[Live Demo](https://hover-animation-demo.vercel.app/)** - View the project in action
+- **[Live Demo](https://lively-panda-c61903.netlify.app/)** - View the project in action
 - **[GitHub Repository](https://github.com/Saurabh-git-hub/Hover-Animation)** - View source code
 
 ---
